@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Friend 🌹</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#ffb6d5,#ff78a8,#ffd1e2);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 30px 15px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    animation: appear 1s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes appear {
+    from {opacity:0; transform:translateY(25px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.card {
+    width: min(95%,720px);
+    padding: 30px 20px;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    background: rgba(255,255,255,.20);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px #a52b6040;
+}
+
+h1 {
+    font-size: clamp(30px,7vw,48px);
+    margin: 18px 0;
+    text-shadow: 0 3px 12px #b52b60;
+}
+
+h2 {
+    margin: 18px 0;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 15px auto;
+    max-width: 600px;
+}
+
+button {
+    background: #e52f70;
+    color: white;
+    border: 2px solid white;
+    border-radius: 40px;
+    padding: 14px 25px;
+    font-size: 17px;
+    margin: 12px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #a51c54;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #bd1854;
+}
+
+.rose {
+    font-size: 45px;
+    margin: 12px;
+}
+
+.big {
+    font-size: 75px;
+    margin: 15px;
+}
+
+.small {
+    font-size: 16px;
+    opacity: .95;
+}
+
+.wishes {
+    text-align: left;
+    line-height: 2;
+    font-size: 18px;
+    padding: 12px;
+}
+
+.wishes p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: float 8s linear forwards;
+    z-index: 0;
+}
+
+@keyframes float {
+    from {transform:translateY(0) rotate(0);opacity:1;}
+    to {transform:translateY(-110vh) rotate(360deg);opacity:0;}
+}
+
+.page > * {
+    position: relative;
+    z-index: 1;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+@media(max-width:500px) {
+    .card {padding:22px 13px;}
+    .wishes {font-size:16px;}
+    .wishes p {font-size:16px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+<div class="card">
+    <div class="rose">🌹 💗 🌹</div>
+    <div class="big">🎀</div>
+
+    <h1>A Special Day For You</h1>
+
+    <p>
+        Hey Friend! ❤️<br>
+        Aaj ka din bahut special hai,
+        because today is YOUR DAY! 🎂
+    </p>
+
+    <p>
+        I have created a little surprise
+        just for you. Are you ready?
+    </p>
+
+    <button onclick="showPage(2)">
+        Open Your Surprise 💌
+    </button>
+
+    <div class="rose">🌷 ❤️ 🌷</div>
+    <div class="footer">Made with lots of wishes 🌸</div>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+<div class="card">
+    <div class="big">🎁</div>
+
+    <h1>A Little Gift For You</h1>
+
+    <p>
+        This is not an ordinary gift.
+        It's a small collection of happiness,
+        friendship and beautiful wishes.
+    </p>
+
+    <h2>🌹 You Deserve The Best 🌹</h2>
+
+    <p>
+        May your life always bloom
+        like these beautiful roses.
+    </p>
+
+    <button onclick="showPage(3)">
+        Open The Next Surprise ✨
+    </button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+<div class="card">
+    <div class="big">💌</div>
+
+    <h1>Choose Your Surprise</h1>
+
+    <p>
+        Ab tumhare liye teen special surprises hain!
+        Choose one and enjoy. ❤️
+    </p>
+
+    <button onclick="showPage(4)">
+        🎂 Birthday Celebration
+    </button>
+
+    <button onclick="showPage(5)">
+        💖 Special Birthday Wishes
+    </button>
+
+    <button onclick="showPage(6)">
+        🌹 A Beautiful Message
+    </button>
+
+    <div class="rose">🌸 🌹 🌸</div>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+<div class="card">
+    <div class="big">🎂🎉</div>
+
+    <h1>HAPPY BIRTHDAY!</h1>
+
+    <h2>Dear Friend ❤️</h2>
+
+    <p>
+        Aaj tumhara special day hai!
+        Celebrate every moment,
+        smile as much as you can
+        and make beautiful memories.
+    </p>
+
+    <div class="rose">🎈 🌹 🎈</div>
+
+    <h2>Wishing You Endless Happiness!</h2>
+
+    <button onclick="showPage(5)">
+        Read Your Wishes 💌
+    </button>
+
+    <button onclick="showPage(3)">
+        Go Back
+    </button>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+<div class="card">
+    <div class="rose">🌹 💗 🌹</div>
+
+    <h1>30 Special Wishes</h1>
+
+    <h2>For My Wonderful Friend</h2>
+
+    <div class="wishes">
+        <p>🌸 1. Happy Birthday, dear Friend!</p>
+        <p>🌸 2. Tumhari life hamesha khushiyon se bhari rahe.</p>
+        <p>🌸 3. May all your dreams come true.</p>
+        <p>🌸 4. Har din tumhare liye ek nayi khushi laaye.</p>
+        <p>🌸 5. Keep smiling and keep shining.</p>
+        <p>🌸 6. Tumhari har wish poori ho.</p>
+        <p>🌸 7. May success always follow you.</p>
+        <p>🌸 8. Life mein kabhi happiness ki kami na ho.</p>
+        <p>🌸 9. You deserve all the beautiful things.</p>
+        <p>🌸 10. Hamesha apne dreams ke peeche jaana.</p>
+        <p>🌸 11. May your future be bright.</p>
+        <p>🌸 12. Tumhari smile hamesha bani rahe.</p>
+        <p>🌸 13. Make every moment memorable.</p>
+        <p>🌸 14. Har mushkil ko himmat se paar karna.</p>
+        <p>🌸 15. May you always stay blessed.</p>
+        <p>🌸 16. Tumhari life roses ki tarah beautiful ho.</p>
+        <p>🌸 17. Never stop believing in yourself.</p>
+        <p>🌸 18. Har subah ek nayi umeed laaye.</p>
+        <p>🌸 19. May laughter fill your every day.</p>
+        <p>🌸 20. Tum hamesha khush aur healthy raho.</p>
+        <p>🌸 21. May you achieve everything you work for.</p>
+        <p>🌸 22. Dosti aur achhi yaadein hamesha bani rahein.</p>
+        <p>🌸 23. May your heart stay full of peace.</p>
+        <p>🌸 24. Keep spreading positivity everywhere.</p>
+        <p>🌸 25. Tumhare sapne haqeeqat ban jaayein.</p>
+        <p>🌸 26. May every year bring new opportunities.</p>
+        <p>🌸 27. You are a wonderful friend.</p>
+        <p>🌸 28. Aaj ka din tumhare liye unforgettable ho.</p>
+        <p>🌸 29. Lots of happiness and best wishes to you!</p>
+        <p>🌸 30. Once again, HAPPY BIRTHDAY! ❤️</p>
+    </div>
+
+    <div class="big">❤️🌹❤️</div>
+
+    <button onclick="showPage(6)">
+        One Last Surprise 💝
+    </button>
+</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+<div class="card">
+    <div class="rose">🌹 🌹 🌹</div>
+
+    <div class="big">💖</div>
+
+    <h1>One Last Message</h1>
+
+    <h2>Dear Friend,</h2>
+
+    <p>
+        Kuch log life mein aakar
+        apni achhi yaadon se jagah bana lete hain.
+    </p>
+
+    <p>
+        I hope tumhari life ka har aane wala saal
+        pehle se zyada beautiful ho.
+    </p>
+
+    <p>
+        Keep being the amazing person you are.
+        Stay happy, stay positive and keep smiling!
+    </p>
+
+    <h2>🌷 Happy Birthday Once Again! 🌷</h2>
+
+    <div class="big">🎂💗🌹</div>
+
+    <p>With lots of best wishes,</p>
+    <h2>Your Friend ❤️</h2>
+
+    <button onclick="showPage(1)">
+        Watch Again 🔁
+    </button>
+</div>
+</section>
+
+<script>
+function showPage(number) {
+    document.querySelectorAll(".page").forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + number)
+        .classList.add("active");
+
+    window.scrollTo(0, 0);
+}
+
+// Floating hearts and roses
+function createHeart() {
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    let items = ["❤️","💕","💗","🌹","🌸","💖"];
+
+    heart.innerHTML = items[
+        Math.floor(Math.random() * items.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (18 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 450);
+</script>
+
+</body>
+</html>
