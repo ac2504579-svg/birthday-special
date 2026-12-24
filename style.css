@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffd6ec, #d9c2ff, #f7d5ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 2;
+}
+
+.page.active {
+    display: block;
+    animation: appear 0.7s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 35px 22px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 40px #a855d855;
+    border: 2px solid white;
+}
+
+h1 {
+    color: #d63384;
+    margin: 15px 0;
+    font-size: 30px;
+}
+
+h2 {
+    color: #a044c4;
+    margin: 18px 0;
+}
+
+h3 {
+    color: #d63384;
+    margin: 15px;
+}
+
+p {
+    color: #75446e;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 12px 0;
+}
+
+.emoji {
+    font-size: 65px;
+    margin: 15px;
+}
+
+button {
+    border: none;
+    padding: 14px 23px;
+    margin: 9px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff69b4, #a855d8);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 15px #d6338466;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.options button {
+    width: 90%;
+    max-width: 300px;
+}
+
+.gift {
+    font-size: 110px;
+    cursor: pointer;
+    margin: 25px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+#finalMessage {
+    animation: appear 1s ease;
+}
+
+#finalMessage p {
+    font-size: 16px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp 6s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 450px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 28px 15px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}
